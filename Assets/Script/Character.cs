@@ -8,7 +8,7 @@ public class Character : MonoBehaviour
 
    void Awake()
     {
-        for(int i = 0; i <= characterComponent.Length; i++)
+        for(int i = 0; i < characterComponent.Length; i++)
         {
             // Used to initialize each component one my one
             // Also stores the reference of which character theyre currently on

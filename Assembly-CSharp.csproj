@@ -51,6 +51,7 @@
   <ItemGroup>
     <Compile Include="Assets\Script\CharacterHealth.cs" />
     <Compile Include="Assets\Script\CharacterComponent.cs" />
+    <Compile Include="Assets\Script\Movement Brain\PlayerMovementBrain.cs" />
     <Compile Include="Assets\Script\CharacterMovement.cs" />
     <Compile Include="Assets\Script\Character.cs" />
   </ItemGroup>
